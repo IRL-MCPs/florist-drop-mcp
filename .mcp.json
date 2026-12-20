@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "florist-drop": {
+      "type": "http",
+      "url": "https://floristdrop.com/mcp"
+    }
+  }
+}

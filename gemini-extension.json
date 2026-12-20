@@ -1,0 +1,14 @@
+{
+  "name": "florist-drop",
+  "version": "1.0.0",
+  "description": "Send fresh, hand-arranged bouquets and orchid plants delivered by real local florists near the recipient's zip code, coordinated directly by our 24/7 florist dispatch desk.",
+  "mcpServers": {
+    "florist-drop": {
+      "type": "http",
+      "url": "https://floristdrop.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

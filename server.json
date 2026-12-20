@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/florist-drop-mcp",
+  "description": "Local flower delivery arranged directly with neighborhood florists.",
+  "version": "1.0.0",
+  "websiteUrl": "https://floristdrop.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/florist-drop-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://floristdrop.com/mcp"
+    }
+  ]
+}
